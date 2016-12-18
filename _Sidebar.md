@@ -1,1 +1,5 @@
 # [[Home]]
+# [[Installation]]
+# [[Update]]
+# [[How it works - Usage]]
+# [[Functions]]
