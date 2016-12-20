@@ -1,4 +1,4 @@
 - Download the repository and unpack it
-- Place the files of the scripts folder in your Domoticz scripts folder
+- Place the lua script script_device_pass2php.lua in the lua folder of your Domoticz scripts folder
 - If you're planning on using pass2php with curl in a PHP enabled webserver place the complete secure folder in your html documents root (ex /var/www).
 - Update secure/pass2php with your settings.
