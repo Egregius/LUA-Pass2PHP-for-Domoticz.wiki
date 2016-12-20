@@ -1,4 +1,4 @@
-Because script_device_pass2php.lua is a basic Domoticz event script it get's triggered upon every device update. Result is that for each device update the pass2php.php script is called. The LUA script encodes the Domoticz lua tables devicechanged, otherdevices, otherdevices_idx and otherdevices_lastupdate to a base64 encoded json table. That string is passed to pass2php.php where it gets decoded in arrays:<br>
+Because script_device_pass2php.lua is a basic Domoticz event script it get's triggered upon every device update. Result is that for each device update the pass2php.php script is called. The LUA script concatenates the Domoticz lua tables devicechanged, otherdevices, otherdevices_idx and otherdevices_lastupdate to a long string. That string is passed to pass2php.php where it gets decoded in arrays:<br>
 devicechanged = $c[]<br>
 otherdevices = $s[]<br>
 otherdevices_idx = $i[]<br>
