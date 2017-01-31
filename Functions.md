@@ -1,8 +1,11 @@
-## sw($idx,$action='',$info='')
-## sl($idx,$level,$info='')
-## ud($idx,$nvalue,$svalue,$info="")
+## sw($name,$action='toggle',$info='')
+$name = name of the device<br>
+$action = 'On', 'Off'. Of none provided toggle is used.<br>
+$info = extra text to sent to the logfile<br>
+## sl($name,$level,$info='')
+## ud($name,$nvalue,$svalue,$info="")
 ## setradiator($name,$dif,$koudst=false,$set)
-## double($idx,$action,$comment='',$wait=1500000)
+## double($name,$action,$comment='',$wait=1500000)
 ## telegram($msg,$silent=true,$to=1)
 ## lg($msg)
 ## ios($msg)
